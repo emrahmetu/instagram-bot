@@ -1,0 +1,181 @@
+{
+  "date": "2026-11-29",
+  "caption": "🇬🇧 Birleşik Krallık Gündemi | 29 Kasım 2026, Pazar\n\n1. 🔒 DWP'ye yönelik siber saldırıdan 48 saat sonra da hizmetler çevrimdışı\nDWP (Çalışma ve Emeklilik Bakanlığı) hizmetleri, siber saldırının üzerinden 48 saatten fazla geçmesine rağmen hâlâ çevrimdışı.\n\n2. ⚠️ DWP'ye siber saldırı: emeklilik, Universal Credit ve PIP sistemleri kapandı\nDWP'nin (Çalışma ve Emeklilik Bakanlığı) neredeyse tüm çevrimiçi sistemleri devre dışı bırakıldı.\n\n3. 💉 Hindistan'da UK vizesi için tüberküloz testi yaptırılacak klinikler belli oldu\nUK vizesine başvuracak kişiler için Hindistan'da tüberküloz (TB) testi yaptırılabilecek klinikler rehberde yayımlandı.\n\n4. 💉 Nijerya'da UK vizesi için tüberküloz testi yaptırılacak klinikler belli oldu\nUK vizesine başvuracak kişiler için Nijerya'da tüberküloz (TB) testi yaptırılabilecek klinikler rehberde yayımlandı.\n\n5. 🍽️ Galler'de yetişkinlerin beşte biri yeterli gıdayı karşılamakta zorlanıyor\nYayımlanan araştırmaya göre Galler'de yetişkinlerin yaklaşık beşte birinin gıda güvenliği düşük ya da çok düşük.\n\n6. 🏥 Grip vakaları artınca Birleşik Krallık hastanelerinde maske zorunluluğu geri döndü\nKışın grip vakalarının artmasıyla hastanelerde zorunlu maske uygulaması yeniden gündeme geldi.\n\n7. 📚 Müfredat revizyonunda öğrenciler finansal dolandırıcılıkları ve yapay zekayı öğrenecek\nUlusal müfredatta yapılacak büyük revizyonla öğrencilere çevrimiçi yanıltıcı içerik ve yanlış bilgiyi fark etme yöntemleri ile pratik yapay zeka becerileri öğretilecek.\n\n8. 👑 Camilla ilk açık mektubunda okumaya acil çağrı yaptı\nSaray yardımcısı, Camilla'nın Birleşik Krallık'a yönelik ilk açık mektubundaki mesajı \"cri de coeur\", yani içten gelen bir çığlık olarak tanımladı.\n\nKaynaklar: Metro, BBC, GOV.UK UKVI, Nation.Cymru, The Independent, Sky News, Evening Standard. Haberler Türkçe özet olarak derlenmiştir. Görseller: Pixabay. Fotoğraflar: Mark Tantrum / CC BY 4.0, Wikimedia Commons.\n\n#İngiltere #UKNews #DWP #SiberSaldırı #Vize #GıdaGüvenliği #Hastane #Eğitim #RalyetAilesi #TenisDavisCup",
+  "images": [
+    "output-en/2026-11-29/00.jpg",
+    "output-en/2026-11-29/01.jpg",
+    "output-en/2026-11-29/02.jpg",
+    "output-en/2026-11-29/03.jpg",
+    "output-en/2026-11-29/04.jpg",
+    "output-en/2026-11-29/05.jpg",
+    "output-en/2026-11-29/06.jpg",
+    "output-en/2026-11-29/07.jpg",
+    "output-en/2026-11-29/08.jpg"
+  ],
+  "story_image": "output-en/2026-11-29/story.jpg",
+  "items": [
+    {
+      "ref": 23,
+      "emoji": "🔒",
+      "title": "DWP'ye yönelik siber saldırıdan 48 saat sonra da hizmetler çevrimdışı",
+      "body": "DWP (Çalışma ve Emeklilik Bakanlığı) hizmetleri, siber saldırının üzerinden 48 saatten fazla geçmesine rağmen hâlâ çevrimdışı.",
+      "source": "Metro",
+      "photo_query": "DWP office Westminster London",
+      "person": "",
+      "person_role": "",
+      "category": "guvenlik",
+      "photo": {
+        "id": "pb:9118102",
+        "provider": "Pixabay",
+        "query": "DWP office Westminster London",
+        "photographer": "Neoboettcher",
+        "page": "https://pixabay.com/photos/big-ben-clock-clock-tower-england-9118102/",
+        "fallback": false
+      }
+    },
+    {
+      "ref": 56,
+      "emoji": "⚠️",
+      "title": "DWP'ye siber saldırı: emeklilik, Universal Credit ve PIP sistemleri kapandı",
+      "body": "DWP'nin (Çalışma ve Emeklilik Bakanlığı) neredeyse tüm çevrimiçi sistemleri devre dışı bırakıldı. Emeklilik, Universal Credit ve PIP başvuru sistemleri de kapalı.",
+      "source": "BBC",
+      "photo_query": "cyber attack security lock digital",
+      "person": "",
+      "person_role": "",
+      "category": "guvenlik",
+      "photo": {
+        "id": "pb:4600766",
+        "provider": "Pixabay",
+        "query": "cyber attack security lock digital",
+        "photographer": "StefanCoders",
+        "page": "https://pixabay.com/photos/vpn-public-wifi-personal-data-4600766/",
+        "fallback": false
+      }
+    },
+    {
+      "ref": 8,
+      "emoji": "💉",
+      "title": "Hindistan'da UK vizesi için tüberküloz testi yaptırılacak klinikler belli oldu",
+      "body": "UK vizesine başvuracak kişiler için Hindistan'da tüberküloz (TB) testi yaptırılabilecek klinikler rehberde yayımlandı.",
+      "source": "GOV.UK UKVI",
+      "photo_query": "UK visa tuberculosis test clinic",
+      "person": "",
+      "person_role": "",
+      "category": "goc",
+      "photo": {
+        "id": "pb:5873170",
+        "provider": "Pixabay",
+        "query": "UK visa tuberculosis test clinic",
+        "photographer": "WiR_Pixs",
+        "page": "https://pixabay.com/photos/vaccine-test-covid-19-5873170/",
+        "fallback": false
+      }
+    },
+    {
+      "ref": 14,
+      "emoji": "💉",
+      "title": "Nijerya'da UK vizesi için tüberküloz testi yaptırılacak klinikler belli oldu",
+      "body": "UK vizesine başvuracak kişiler için Nijerya'da tüberküloz (TB) testi yaptırılabilecek klinikler rehberde yayımlandı.",
+      "source": "GOV.UK UKVI",
+      "photo_query": "UK visa medical test centre",
+      "person": "",
+      "person_role": "",
+      "category": "goc",
+      "photo": {
+        "id": "pb:217042",
+        "provider": "Pixabay",
+        "query": "UK visa medical test centre",
+        "photographer": "PublicDomainPictures",
+        "page": "https://pixabay.com/photos/lab-research-chemistry-test-217042/",
+        "fallback": false
+      }
+    },
+    {
+      "ref": 20,
+      "emoji": "🍽️",
+      "title": "Galler'de yetişkinlerin beşte biri yeterli gıdayı karşılamakta zorlanıyor",
+      "body": "Yayımlanan araştırmaya göre Galler'de yetişkinlerin yaklaşık beşte birinin gıda güvenliği düşük ya da çok düşük. Gıda güvensizliği yaşayanların yarısından fazlası gıda bankasından veya başka bir kaynaktan yardım almadı.",
+      "source": "Nation.Cymru",
+      "photo_query": "food bank empty shelves UK",
+      "person": "",
+      "person_role": "",
+      "category": "gundem",
+      "photo": {
+        "id": "pb:10430557",
+        "provider": "Pixabay",
+        "query": "food bank empty shelves UK",
+        "photographer": "Couleur",
+        "page": "https://pixabay.com/photos/cheese-shelves-cheese-storage-10430557/",
+        "fallback": false
+      }
+    },
+    {
+      "ref": 78,
+      "emoji": "🏥",
+      "title": "Grip vakaları artınca Birleşik Krallık hastanelerinde maske zorunluluğu geri döndü",
+      "body": "Kışın grip vakalarının artmasıyla hastanelerde zorunlu maske uygulaması yeniden gündeme geldi. Aşısız olan klinik risk gruplarındaki kişiler çok daha büyük risk altında olabilir.",
+      "source": "The Independent",
+      "photo_query": "NHS hospital face mask patient",
+      "person": "",
+      "person_role": "",
+      "category": "saglik",
+      "photo": {
+        "id": "pb:3881133",
+        "provider": "Pixabay",
+        "query": "NHS hospital face mask patient",
+        "photographer": "9645453",
+        "page": "https://pixabay.com/photos/woman-beauty-girl-gold-face-3881133/",
+        "fallback": false
+      }
+    },
+    {
+      "ref": 37,
+      "emoji": "📚",
+      "title": "Müfredat revizyonunda öğrenciler finansal dolandırıcılıkları ve yapay zekayı öğrenecek",
+      "body": "Ulusal müfredatta yapılacak büyük revizyonla öğrencilere çevrimiçi yanıltıcı içerik ve yanlış bilgiyi fark etme yöntemleri ile pratik yapay zeka becerileri öğretilecek.",
+      "source": "Sky News",
+      "photo_query": "school classroom students learning",
+      "person": "",
+      "person_role": "",
+      "category": "gundem",
+      "photo": {
+        "id": "pb:10174576",
+        "provider": "Pixabay",
+        "query": "school classroom students learning",
+        "photographer": "geralt",
+        "page": "https://pixabay.com/photos/classroom-students-discussion-10174576/",
+        "fallback": false
+      }
+    },
+    {
+      "ref": 52,
+      "emoji": "👑",
+      "title": "Camilla ilk açık mektubunda okumaya acil çağrı yaptı",
+      "body": "Saray yardımcısı, Camilla'nın Birleşik Krallık'a yönelik ilk açık mektubundaki mesajı \"cri de coeur\", yani içten gelen bir çığlık olarak tanımladı.",
+      "source": "Evening Standard",
+      "photo_query": "Camilla Queen Consort official portrait",
+      "person": "Camilla, Queen Consort",
+      "person_role": "royal",
+      "category": "kraliyet",
+      "photo": {
+        "id": "wm:Queen Camilla in Aotearoa 2019.jpg",
+        "provider": "Wikimedia Commons",
+        "person": "Camilla, Queen Consort",
+        "license": "CC BY 4.0",
+        "photographer": "Mark Tantrum",
+        "page": "https://commons.wikimedia.org/wiki/File:Queen_Camilla_in_Aotearoa_2019.jpg",
+        "credit": "Mark Tantrum / CC BY 4.0, Wikimedia Commons"
+      }
+    }
+  ],
+  "history_keys": [
+    "dwpservicesarestillofflinemorethan48hoursaftercyberattack",
+    "whatweknowaboutdepartmentforworkandpensionscyberattack",
+    "guidanceindiatuberculosistestclinicsforaukvisa",
+    "guidancenigeriatuberculosistestclinicsforaukvisa",
+    "oneinfiveadultsinwalesstruggletoaffordenoughfoodsurveyfinds",
+    "mandatoryfacemasksreturntoukhospitalsaswinterflucasessurge",
+    "studentswillbetaughtaboutfinancialscamsandaiincurriculumoverhaul",
+    "camillaissuesurgentreadingpleainfirsteveropenlettertouk"
+  ]
+}
